@@ -1,19 +1,31 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Vivek - Computer Engineering Student Portfolio. Passionate about programming, web development, and technology.">
-    <meta name="keywords" content="Vivek, Portfolio, Computer Engineering, Web Developer, Python, C++">
-    <meta name="author" content="Vivek">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Vivek - Computer Engineering Student Portfolio. Passionate about programming, web development, and technology."
+    />
+    <meta
+      name="keywords"
+      content="Vivek, Portfolio, Computer Engineering, Web Developer, Python, C++"
+    />
+    <meta name="author" content="Vivek" />
     <title>Vivek | Computer Engineering Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <!-- Cursor Glow Effect -->
     <div class="cursor-glow" id="cursorGlow"></div>
 
@@ -22,485 +34,624 @@
 
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#hero" class="nav-logo">
-                <span class="logo-bracket">&lt;</span>V<span class="logo-dot">.</span>S<span class="logo-bracket">/&gt;</span>
-            </a>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
-                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
-                <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
-                <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
-                <li><a href="#hobbies" class="nav-link" data-section="hobbies">Hobbies</a></li>
-                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
-            </ul>
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
-                <span class="hamburger"></span>
-            </button>
-        </div>
+      <div class="nav-container">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>V<span class="logo-dot">.</span
+          >S<span class="logo-bracket">/&gt;</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="#hero" class="nav-link active" data-section="hero">Home</a>
+          </li>
+          <li>
+            <a href="#about" class="nav-link" data-section="about">About</a>
+          </li>
+          <li>
+            <a href="#education" class="nav-link" data-section="education"
+              >Education</a
+            >
+          </li>
+          <li>
+            <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+          </li>
+          <li>
+            <a href="#hobbies" class="nav-link" data-section="hobbies"
+              >Hobbies</a
+            >
+          </li>
+          <li>
+            <a href="#contact" class="nav-link" data-section="contact"
+              >Contact</a
+            >
+          </li>
+        </ul>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="hamburger"></span>
+        </button>
+      </div>
     </nav>
 
     <!-- Hero Section -->
     <section class="hero" id="hero">
-        <div class="hero-bg-grid"></div>
-        <div class="hero-content">
-            <div class="hero-text">
-                <div class="hero-greeting">
-                    <span class="greeting-line"></span>
-                    <span class="greeting-text">Hello, I'm</span>
-                </div>
-                <h1 class="hero-name">
-                    <span class="name-line" data-delay="0">Vivek Saw</span>
-                </h1>
-                <div class="hero-title-wrapper">
-                    <span class="hero-title-prefix">A</span>
-                    <div class="hero-title-rotate">
-                        <span class="rotate-text active">Computer Engineer</span>
-                        <span class="rotate-text">Web Developer</span>
-                        <span class="rotate-text">Problem Solver</span>
-                        <span class="rotate-text">Tech Enthusiast</span>
-                    </div>
-                </div>
-                <p class="hero-description">
-                    Passionate about building digital solutions and exploring the frontiers of technology.
-                    Currently pursuing B.E. in Computer Engineering.
-                </p>
-                <div class="hero-cta">
-                    <a href="#contact" class="btn btn-primary" id="heroContactBtn">
-                        <span>Get in Touch</span>
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                    <a href="#about" class="btn btn-outline" id="heroAboutBtn">
-                        <span>Know More</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </a>
-                </div>
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <span class="stat-number" data-count="9.43">0</span>
-                        <span class="stat-label">SGPA</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat-item">
-                        <span class="stat-number" data-count="3">0</span>
-                        <span class="stat-label">Languages</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat-item">
-                        <span class="stat-number" data-count="5">0</span>
-                        <span class="stat-label">Tools</span>
-                    </div>
-                </div>
+      <div class="hero-bg-grid"></div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-greeting">
+            <span class="greeting-line"></span>
+            <span class="greeting-text">Hello, I'm</span>
+          </div>
+          <h1 class="hero-name">
+            <span class="name-line" data-delay="0">Vivek Saw</span>
+          </h1>
+          <div class="hero-title-wrapper">
+            <span class="hero-title-prefix">A</span>
+            <div class="hero-title-rotate">
+              <span class="rotate-text active">Computer Engineer</span>
+              <span class="rotate-text">Web Developer</span>
+              <span class="rotate-text">Problem Solver</span>
+              <span class="rotate-text">Tech Enthusiast</span>
             </div>
-            <div class="hero-visual">
-                <div class="hero-image-container">
-                    <div class="hero-image-ring ring-1"></div>
-                    <div class="hero-image-ring ring-2"></div>
-                    <div class="hero-image-ring ring-3"></div>
-                    <div class="hero-image-wrapper">
-                        <img src="profile.png" alt="Vivek - Computer Engineering Student" class="hero-image" id="heroImage">
-                    </div>
-                    <!-- Floating Tech Icons -->
-                    <div class="floating-icon icon-1"><i class="fab fa-python"></i></div>
-                    <div class="floating-icon icon-2"><i class="fab fa-html5"></i></div>
-                    <div class="floating-icon icon-3"><i class="fab fa-css3-alt"></i></div>
-                    <div class="floating-icon icon-4"><i class="fas fa-code"></i></div>
-                    <div class="floating-icon icon-5"><i class="fas fa-terminal"></i></div>
-                </div>
+          </div>
+          <p class="hero-description">
+            Passionate about building digital solutions and exploring the
+            frontiers of technology. Currently pursuing B.E. in Computer
+            Engineering.
+          </p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary" id="heroContactBtn">
+              <span>Get in Touch</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="#about" class="btn btn-outline" id="heroAboutBtn">
+              <span>Know More</span>
+              <i class="fas fa-chevron-down"></i>
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-count="9.43">0</span>
+              <span class="stat-label">SGPA</span>
             </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="3">0</span>
+              <span class="stat-label">Languages</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="5">0</span>
+              <span class="stat-label">Tools</span>
+            </div>
+          </div>
         </div>
-        <div class="scroll-indicator" id="scrollIndicator">
-            <div class="scroll-mouse">
-                <div class="scroll-wheel"></div>
+        <div class="hero-visual">
+          <div class="hero-image-container">
+            <div class="hero-image-ring ring-1"></div>
+            <div class="hero-image-ring ring-2"></div>
+            <div class="hero-image-ring ring-3"></div>
+            <div class="hero-image-wrapper">
+              <img
+                src="profile.png"
+                alt="Vivek - Computer Engineering Student"
+                class="hero-image"
+                id="heroImage"
+              />
             </div>
-            <span>Scroll Down</span>
+            <!-- Floating Tech Icons -->
+            <div class="floating-icon icon-1">
+              <i class="fab fa-python"></i>
+            </div>
+            <div class="floating-icon icon-2"><i class="fab fa-html5"></i></div>
+            <div class="floating-icon icon-3">
+              <i class="fab fa-css3-alt"></i>
+            </div>
+            <div class="floating-icon icon-4"><i class="fas fa-code"></i></div>
+            <div class="floating-icon icon-5">
+              <i class="fas fa-terminal"></i>
+            </div>
+          </div>
         </div>
+      </div>
+      <div class="scroll-indicator" id="scrollIndicator">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+        <span>Scroll Down</span>
+      </div>
     </section>
 
     <!-- About Section -->
     <section class="section about" id="about">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">&lt;about&gt;</span>
-                <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="about-content">
-                <div class="about-card glass-card reveal-left">
-                    <div class="about-icon-wrapper">
-                        <i class="fas fa-user-graduate"></i>
-                    </div>
-                    <h3>Who I Am</h3>
-                    <p>I am a passionate and curious computer engineering student with a strong interest in programming and technology. I love solving complex problems and turning ideas into reality through code.</p>
-                </div>
-                <div class="about-card glass-card reveal-right">
-                    <div class="about-icon-wrapper">
-                        <i class="fas fa-rocket"></i>
-                    </div>
-                    <h3>What I Do</h3>
-                    <p>I specialize in building web experiences with HTML & CSS, developing applications with C, C++, and Python, and creating visual designs with Adobe Photoshop. I'm always eager to learn new technologies.</p>
-                </div>
-                <div class="about-card glass-card reveal-up">
-                    <div class="about-icon-wrapper">
-                        <i class="fas fa-bullseye"></i>
-                    </div>
-                    <h3>My Goals</h3>
-                    <p>I aspire to become a skilled software engineer who creates innovative solutions. I'm committed to continuous learning and contributing to meaningful projects that make a difference.</p>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">&lt;about&gt;</span>
+          <h2 class="section-title">
+            About <span class="text-gradient">Me</span>
+          </h2>
+          <div class="section-line"></div>
         </div>
+        <div class="about-content">
+          <div class="about-card glass-card reveal-left">
+            <div class="about-icon-wrapper">
+              <i class="fas fa-user-graduate"></i>
+            </div>
+            <h3>Who I Am</h3>
+            <p>
+              I am a passionate and curious computer engineering student with a
+              strong interest in programming and technology. I love solving
+              complex problems and turning ideas into reality through code.
+            </p>
+          </div>
+          <div class="about-card glass-card reveal-right">
+            <div class="about-icon-wrapper">
+              <i class="fas fa-rocket"></i>
+            </div>
+            <h3>What I Do</h3>
+            <p>
+              I specialize in building web experiences with HTML & CSS,
+              developing applications with C, C++, and Python, and creating
+              visual designs with Adobe Photoshop. I'm always eager to learn new
+              technologies.
+            </p>
+          </div>
+          <div class="about-card glass-card reveal-up">
+            <div class="about-icon-wrapper">
+              <i class="fas fa-bullseye"></i>
+            </div>
+            <h3>My Goals</h3>
+            <p>
+              I aspire to become a skilled software engineer who creates
+              innovative solutions. I'm committed to continuous learning and
+              contributing to meaningful projects that make a difference.
+            </p>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Education Section -->
     <section class="section education" id="education">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">&lt;education&gt;</span>
-                <h2 class="section-title">My <span class="text-gradient">Education</span></h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="timeline">
-                <div class="timeline-item reveal-left" id="edu1">
-                    <div class="timeline-dot">
-                        <div class="dot-pulse"></div>
-                    </div>
-                    <div class="timeline-card glass-card">
-                        <div class="timeline-badge">
-                            <i class="fas fa-university"></i>
-                        </div>
-                        <span class="timeline-date">2024 – Present</span>
-                        <h3>Bachelor of Engineering (B.E.)</h3>
-                        <h4>Computer Engineering</h4>
-                        <p class="timeline-institution">
-                            <i class="fas fa-map-marker-alt"></i>
-                            Thakur College of Engineering & Technology
-                        </p>
-                        <div class="timeline-achievement">
-                            <div class="achievement-badge">
-                                <span class="achievement-value">9.43</span>
-                                <span class="achievement-label">SGPA</span>
-                            </div>
-                            <span class="achievement-text">First Semester</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item reveal-right" id="edu2">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card glass-card">
-                        <div class="timeline-badge">
-                            <i class="fas fa-school"></i>
-                        </div>
-                        <span class="timeline-date">2022 – 2024</span>
-                        <h3>Junior College</h3>
-                        <h4>Higher Secondary Education</h4>
-                        <p class="timeline-institution">
-                            <i class="fas fa-map-marker-alt"></i>
-                            12th Grade
-                        </p>
-                        <div class="timeline-achievement">
-                            <div class="achievement-badge">
-                                <span class="achievement-value">82.5%</span>
-                                <span class="achievement-label">Score</span>
-                            </div>
-                            <span class="achievement-text">2023 - 2024</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item reveal-left" id="edu3">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card glass-card">
-                        <div class="timeline-badge">
-                            <i class="fas fa-book-open"></i>
-                        </div>
-                        <span class="timeline-date">2015 – 2022</span>
-                        <h3>Secondary School</h3>
-                        <h4>Secondary Education</h4>
-                        <p class="timeline-institution">
-                            <i class="fas fa-map-marker-alt"></i>
-                            10th Grade
-                        </p>
-                        <div class="timeline-achievement">
-                            <div class="achievement-badge">
-                                <span class="achievement-value">84%</span>
-                                <span class="achievement-label">Score</span>
-                            </div>
-                            <span class="achievement-text">2021-2022</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">&lt;education&gt;</span>
+          <h2 class="section-title">
+            My <span class="text-gradient">Education</span>
+          </h2>
+          <div class="section-line"></div>
         </div>
+        <div class="timeline">
+          <div class="timeline-item reveal-left" id="edu1">
+            <div class="timeline-dot">
+              <div class="dot-pulse"></div>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-badge">
+                <i class="fas fa-university"></i>
+              </div>
+              <span class="timeline-date">2024 – Present</span>
+              <h3>Bachelor of Engineering (B.E.)</h3>
+              <h4>Computer Engineering</h4>
+              <p class="timeline-institution">
+                <i class="fas fa-map-marker-alt"></i>
+                Thakur College of Engineering & Technology
+                <p>First Semester :- 9.43</p>
+                  <p>Second Semester :- 9.77</p>
+                  <p>Thrid Semester :- 9.50</p>
+              </p>
+              <div class="timeline-achievement">
+                <div class="achievement-badge">
+                  <span class="achievement-value">9.52</span>
+                  <span class="achievement-label">SGPA</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item reveal-right" id="edu2">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-badge">
+                <i class="fas fa-school"></i>
+              </div>
+              <span class="timeline-date">2022 – 2024</span>
+              <h3>Junior College</h3>
+              <h4>Higher Secondary Education</h4>
+              <p class="timeline-institution">
+                <i class="fas fa-map-marker-alt"></i>
+                12th Grade
+              </p>
+              <div class="timeline-achievement">
+                <div class="achievement-badge">
+                  <span class="achievement-value">82.5%</span>
+                  <span class="achievement-label">Score</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item reveal-left" id="edu3">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-badge">
+                <i class="fas fa-book-open"></i>
+              </div>
+              <span class="timeline-date">2015 – 2022</span>
+              <h3>Secondary School</h3>
+              <h4>Secondary Education</h4>
+              <p class="timeline-institution">
+                <i class="fas fa-map-marker-alt"></i>
+                10th Grade
+              </p>
+              <div class="timeline-achievement">
+                <div class="achievement-badge">
+                  <span class="achievement-value">84%</span>
+                  <span class="achievement-label">Score</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Skills Section -->
     <section class="section skills" id="skills">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">&lt;skills&gt;</span>
-                <h2 class="section-title">Technical <span class="text-gradient">Skills</span></h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="skills-grid">
-                <!-- Programming Languages -->
-                <div class="skill-category glass-card reveal-up" id="skillProgramming">
-                    <div class="skill-category-header">
-                        <div class="skill-category-icon">
-                            <i class="fas fa-laptop-code"></i>
-                        </div>
-                        <h3>Programming Languages</h3>
-                    </div>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <div class="skill-icon-small"><i class="fas fa-c"></i></div>
-                                <span class="skill-name">C</span>
-                            </div>
-                            <div class="skill-bar-wrapper">
-                                <div class="skill-bar" data-width="75"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <div class="skill-icon-small"><i class="fas fa-code"></i></div>
-                                <span class="skill-name">C++</span>
-                            </div>
-                            <div class="skill-bar-wrapper">
-                                <div class="skill-bar" data-width="70"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <div class="skill-icon-small"><i class="fab fa-python"></i></div>
-                                <span class="skill-name">Python</span>
-                            </div>
-                            <div class="skill-bar-wrapper">
-                                <div class="skill-bar" data-width="65"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Web Development -->
-                <div class="skill-category glass-card reveal-up" id="skillWeb">
-                    <div class="skill-category-header">
-                        <div class="skill-category-icon">
-                            <i class="fas fa-globe"></i>
-                        </div>
-                        <h3>Web Development</h3>
-                    </div>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <div class="skill-icon-small"><i class="fab fa-html5"></i></div>
-                                <span class="skill-name">HTML</span>
-                            </div>
-                            <div class="skill-bar-wrapper">
-                                <div class="skill-bar" data-width="80"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <div class="skill-icon-small"><i class="fab fa-css3-alt"></i></div>
-                                <span class="skill-name">CSS</span>
-                            </div>
-                            <div class="skill-bar-wrapper">
-                                <div class="skill-bar" data-width="75"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Software & Tools -->
-                <div class="skill-category glass-card reveal-up" id="skillTools">
-                    <div class="skill-category-header">
-                        <div class="skill-category-icon">
-                            <i class="fas fa-tools"></i>
-                        </div>
-                        <h3>Software & Tools</h3>
-                    </div>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <div class="skill-icon-small"><i class="fas fa-paint-brush"></i></div>
-                                <span class="skill-name">Adobe Photoshop</span>
-                            </div>
-                            <div class="skill-bar-wrapper">
-                                <div class="skill-bar" data-width="70"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <div class="skill-icon-small"><i class="fas fa-file-word"></i></div>
-                                <span class="skill-name">MS Word</span>
-                            </div>
-                            <div class="skill-bar-wrapper">
-                                <div class="skill-bar" data-width="85"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <div class="skill-icon-small"><i class="fas fa-file-powerpoint"></i></div>
-                                <span class="skill-name">MS PowerPoint</span>
-                            </div>
-                            <div class="skill-bar-wrapper">
-                                <div class="skill-bar" data-width="80"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <div class="skill-icon-small"><i class="fas fa-file-excel"></i></div>
-                                <span class="skill-name">MS Excel</span>
-                            </div>
-                            <div class="skill-bar-wrapper">
-                                <div class="skill-bar" data-width="75"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">&lt;skills&gt;</span>
+          <h2 class="section-title">
+            Technical <span class="text-gradient">Skills</span>
+          </h2>
+          <div class="section-line"></div>
         </div>
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <div
+            class="skill-category glass-card reveal-up"
+            id="skillProgramming"
+          >
+            <div class="skill-category-header">
+              <div class="skill-category-icon">
+                <i class="fas fa-laptop-code"></i>
+              </div>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <div class="skill-icon-small"><i class="fas fa-c"></i></div>
+                  <span class="skill-name">C++</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-width="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <div class="skill-icon-small">
+                    <i class="fas fa-code"></i>
+                  </div>
+                  <span class="skill-name">Java</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-width="75"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <div class="skill-icon-small">
+                    <i class="fab fa-python"></i>
+                  </div>
+                  <span class="skill-name">Python</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-width="65"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Web Development -->
+          <div class="skill-category glass-card reveal-up" id="skillWeb">
+            <div class="skill-category-header">
+              <div class="skill-category-icon">
+                <i class="fas fa-globe"></i>
+              </div>
+              <h3>Web Development</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <div class="skill-icon-small">
+                    <i class="fab fa-html5"></i>
+                  </div>
+                  <span class="skill-name">HTML,CSS,JAVASCRIPT</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-width="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <div class="skill-icon-small">
+                    <i class="fab fa-css3-alt"></i>
+                  </div>
+                  <span class="skill-name">REACT</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-width="75"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Software & Tools -->
+          <div class="skill-category glass-card reveal-up" id="skillTools">
+            <div class="skill-category-header">
+              <div class="skill-category-icon">
+                <i class="fas fa-tools"></i>
+              </div>
+              <h3>Software & Tools</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <div class="skill-icon-small">
+                    <i class="fas fa-paint-brush"></i>
+                  </div>
+                  <span class="skill-name">Git,Github</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-width="70"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <div class="skill-icon-small">
+                    <i class="fas fa-file-word"></i>
+                  </div>
+                  <span class="skill-name">Adobe Photoshop</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-width="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <div class="skill-icon-small">
+                    <i class="fas fa-file-powerpoint"></i>
+                  </div>
+                  <span class="skill-name">MS Word,MS PowerPoint</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-width="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <div class="skill-icon-small">
+                    <i class="fas fa-file-excel"></i>
+                  </div>
+                  <span class="skill-name">MS Excel</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-width="75"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Hobbies Section -->
     <section class="section hobbies" id="hobbies">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">&lt;hobbies&gt;</span>
-                <h2 class="section-title">My <span class="text-gradient">Hobbies</span></h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="hobbies-grid">
-                <div class="hobby-card glass-card reveal-up" id="hobby1">
-                    <div class="hobby-icon-wrapper">
-                        <div class="hobby-icon-bg"></div>
-                        <i class="fas fa-microchip"></i>
-                    </div>
-                    <h3>Learning New Technologies</h3>
-                    <p>Constantly exploring emerging tech trends, frameworks, and tools to stay ahead in the ever-evolving world of technology.</p>
-                    <div class="hobby-tags">
-                        <span class="hobby-tag">AI/ML</span>
-                        <span class="hobby-tag">Cloud</span>
-                        <span class="hobby-tag">DevOps</span>
-                    </div>
-                </div>
-                <div class="hobby-card glass-card reveal-up" id="hobby2">
-                    <div class="hobby-icon-wrapper">
-                        <div class="hobby-icon-bg"></div>
-                        <i class="fas fa-palette"></i>
-                    </div>
-                    <h3>Creative</h3>
-                    <p>Expressing creativity through digital design, photo editing, and visual storytelling using tools like Adobe Photoshop.</p>
-                    <div class="hobby-tags">
-                        <span class="hobby-tag">Design</span>
-                        <span class="hobby-tag">Art</span>
-                        <span class="hobby-tag">UI/UX</span>
-                    </div>
-                </div>
-                <div class="hobby-card glass-card reveal-up" id="hobby3">
-                    <div class="hobby-icon-wrapper">
-                        <div class="hobby-icon-bg"></div>
-                        <i class="fas fa-gamepad"></i>
-                    </div>
-                    <h3>Gaming</h3>
-                    <p>Enjoying immersive gaming experiences that sharpen strategic thinking, problem-solving, and teamwork skills.</p>
-                    <div class="hobby-tags">
-                        <span class="hobby-tag">Strategy</span>
-                        <span class="hobby-tag">FPS</span>
-                        <span class="hobby-tag">RPG</span>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">&lt;hobbies&gt;</span>
+          <h2 class="section-title">
+            My <span class="text-gradient">Hobbies</span>
+          </h2>
+          <div class="section-line"></div>
         </div>
+        <div class="hobbies-grid">
+          <div class="hobby-card glass-card reveal-up" id="hobby1">
+            <div class="hobby-icon-wrapper">
+              <div class="hobby-icon-bg"></div>
+              <i class="fas fa-microchip"></i>
+            </div>
+            <h3>Learning New Technologies</h3>
+            <p>
+              Constantly exploring emerging tech trends, frameworks, and tools
+              to stay ahead in the ever-evolving world of technology.
+            </p>
+            <div class="hobby-tags">
+              <span class="hobby-tag">AI/ML</span>
+              <span class="hobby-tag">Cloud</span>
+              <span class="hobby-tag">DevOps</span>
+            </div>
+          </div>
+          <div class="hobby-card glass-card reveal-up" id="hobby2">
+            <div class="hobby-icon-wrapper">
+              <div class="hobby-icon-bg"></div>
+              <i class="fas fa-palette"></i>
+            </div>
+            <h3>Creative</h3>
+            <p>
+              Expressing creativity through digital design, photo editing, and
+              visual storytelling using tools like Adobe Photoshop.
+            </p>
+            <div class="hobby-tags">
+              <span class="hobby-tag">Design</span>
+              <span class="hobby-tag">Art</span>
+              <span class="hobby-tag">UI/UX</span>
+            </div>
+          </div>
+          <div class="hobby-card glass-card reveal-up" id="hobby3">
+            <div class="hobby-icon-wrapper">
+              <div class="hobby-icon-bg"></div>
+              <i class="fas fa-gamepad"></i>
+            </div>
+            <h3>Gaming</h3>
+            <p>
+              Enjoying immersive gaming experiences that sharpen strategic
+              thinking, problem-solving, and teamwork skills.
+            </p>
+            <div class="hobby-tags">
+              <span class="hobby-tag">Strategy</span>
+              <span class="hobby-tag">FPS</span>
+              <span class="hobby-tag">RPG</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Contact Section -->
     <section class="section contact" id="contact">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">&lt;contact&gt;</span>
-                <h2 class="section-title">Get in <span class="text-gradient">Touch</span></h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info reveal-left">
-                    <h3>Let's Connect</h3>
-                    <p>I'm always open to discussing new opportunities, collaborations, or just a friendly conversation about tech!</p>
-                    <div class="contact-methods">
-                        <div class="contact-method">
-                            <div class="contact-method-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div>
-                                <span class="contact-method-label">Email</span>
-                                <span class="contact-method-value">vivek@example.com</span>
-                            </div>
-                        </div>
-                        <div class="contact-method">
-                            <div class="contact-method-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div>
-                                <span class="contact-method-label">Location</span>
-                                <span class="contact-method-value">Mumbai, India</span>
-                            </div>
-                        </div>
-                        <div class="contact-method">
-                            <div class="contact-method-icon">
-                                <i class="fas fa-graduation-cap"></i>
-                            </div>
-                            <div>
-                                <span class="contact-method-label">College</span>
-                                <span class="contact-method-value">TCET, Mumbai</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="social-links">
-                        <a href="#" class="social-link" id="socialGithub" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="#" class="social-link" id="socialLinkedin" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#" class="social-link" id="socialTwitter" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                        <a href="#" class="social-link" id="socialInstagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-                <div class="contact-form-wrapper reveal-right">
-                    <form class="contact-form glass-card" id="contactForm">
-                        <div class="form-group">
-                            <label for="nameInput">Your Name</label>
-                            <input type="text" id="nameInput" class="form-input" placeholder="John Doe" required>
-                            <div class="input-line"></div>
-                        </div>
-                        <div class="form-group">
-                            <label for="emailInput">Your Email</label>
-                            <input type="email" id="emailInput" class="form-input" placeholder="john@example.com" required>
-                            <div class="input-line"></div>
-                        </div>
-                        <div class="form-group">
-                            <label for="messageInput">Message</label>
-                            <textarea id="messageInput" class="form-input form-textarea" placeholder="Write your message..." rows="4" required></textarea>
-                            <div class="input-line"></div>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
-                            <span>Send Message</span>
-                            <i class="fas fa-paper-plane"></i>
-                        </button>
-                    </form>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">&lt;contact&gt;</span>
+          <h2 class="section-title">
+            Get in <span class="text-gradient">Touch</span>
+          </h2>
+          <div class="section-line"></div>
         </div>
+        <div class="contact-content">
+          <div class="contact-info reveal-left">
+            <h3>Let's Connect</h3>
+            <p>
+              I'm always open to discussing new opportunities, collaborations,
+              or just a friendly conversation about tech!
+            </p>
+            <div class="contact-methods">
+              <div class="contact-method">
+                <div class="contact-method-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div>
+                  <span class="contact-method-label">Email</span>
+                  <span class="contact-method-value">vivek@example.com</span>
+                </div>
+              </div>
+              <div class="contact-method">
+                <div class="contact-method-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                  <span class="contact-method-label">Location</span>
+                  <span class="contact-method-value">Mumbai, India</span>
+                </div>
+              </div>
+              <div class="contact-method">
+                <div class="contact-method-icon">
+                  <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div>
+                  <span class="contact-method-label">College</span>
+                  <span class="contact-method-value">TCET, Mumbai</span>
+                </div>
+              </div>
+            </div>
+            <div class="social-links">
+              <a
+                href="#"
+                class="social-link"
+                id="socialGithub"
+                aria-label="GitHub"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a
+                href="#"
+                class="social-link"
+                id="socialLinkedin"
+                aria-label="LinkedIn"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a
+                href="#"
+                class="social-link"
+                id="socialTwitter"
+                aria-label="Twitter"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a
+                href="#"
+                class="social-link"
+                id="socialInstagram"
+                aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+          <div class="contact-form-wrapper reveal-right">
+            <form class="contact-form glass-card" id="contactForm">
+              <div class="form-group">
+                <label for="nameInput">Your Name</label>
+                <input
+                  type="text"
+                  id="nameInput"
+                  class="form-input"
+                  placeholder="John Doe"
+                  required
+                />
+                <div class="input-line"></div>
+              </div>
+              <div class="form-group">
+                <label for="emailInput">Your Email</label>
+                <input
+                  type="email"
+                  id="emailInput"
+                  class="form-input"
+                  placeholder="john@example.com"
+                  required
+                />
+                <div class="input-line"></div>
+              </div>
+              <div class="form-group">
+                <label for="messageInput">Message</label>
+                <textarea
+                  id="messageInput"
+                  class="form-input form-textarea"
+                  placeholder="Write your message..."
+                  rows="4"
+                  required
+                ></textarea>
+                <div class="input-line"></div>
+              </div>
+              <button
+                type="submit"
+                class="btn btn-primary btn-submit"
+                id="submitBtn"
+              >
+                <span>Send Message</span>
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer" id="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <span class="logo-bracket">&lt;</span>V<span class="logo-dot">.</span>S<span class="logo-bracket">/&gt;</span>
-                </div>
-                <p class="footer-text">Designed & Built by <span class="text-gradient">Vivek</span></p>
-                <p class="footer-copyright">&copy; 2026 All Rights Reserved.</p>
-            </div>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <span class="logo-bracket">&lt;</span>V<span class="logo-dot"
+              >.</span
+            >S<span class="logo-bracket">/&gt;</span>
+          </div>
+          <p class="footer-text">
+            Designed & Built by <span class="text-gradient">Vivek</span>
+          </p>
+          <p class="footer-copyright">&copy; 2026 All Rights Reserved.</p>
         </div>
+      </div>
     </footer>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
